@@ -1,23 +1,115 @@
-<h1 align="center">Hi 👋, I'm Khushi</h1>
-<h3 align="center">A passionate coder from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=khushi0806&label=Profile%20views&color=0e75b6&style=flat" alt="khushi0806" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khushi0806" alt="khushi0806" /></a> </p>
+# Hi 👋, I'm Khushi
 
-- 🌱 I’m currently learning **C++, Python**
+### AI & ML Undergraduate | Software Developer | Problem Solver
 
-- 📫 How to reach me **khushi31806@gmail.com**
+🎓 Computer Science Engineering (AI & ML)  
+📍 Chandigarh, India
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p>
+  <a href="https://github.com/Khushi0806">
+    <img src="https://komarev.com/ghpvc/?username=Khushi0806&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khushi0806&show_icons=true&locale=en&layout=compact" alt="khushi0806" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=khushi0806&show_icons=true&locale=en" alt="khushi0806" /></p>
+## 👩‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=khushi0806&" alt="khushi0806" /></p>
+- 🎓 Pursuing B.E. (Hons.) in Computer Science Engineering with specialization in AI & ML.
+- 💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
+- 🌱 Currently strengthening my DSA skills in C++ and exploring advanced AI/ML concepts.
+- 🔬 Interested in building intelligent solutions for real-world problems.
+- 🏆 Winner of Tekathon 2025.
+- 🚀 National Semifinalist at Flipkart GRiD 7.0.
+- 📄 Research paper presented at IEEE AIC 2025.
+- 📫 Reach me at: **khushi31806@gmail.com**
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts,sql" />
+</p>
+
+### Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,redux,nodejs,nextjs" />
+</p>
+
+### AI / Machine Learning
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+### Tools & Technologies
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,mysql,gcp,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🧠 Brain Tumor Segmentation | Hybrid CNN + U-Net for medical image segmentation |
+| 🚦 IntelliRoute | AI-powered intelligent traffic management |
+| 💰 FinTube | FinTech project developed during HackTech |
+| 📚 Book Recommendation System | Personalized recommendations using KNN |
+| ✍️ Post Composer | Multi-platform post composer built with React |
+
+---
+
+## 🏆 Achievements
+
+- 🥇 Winner – Tekathon 2025
+- 🚀 National Semifinalist – Flipkart GRiD 7.0
+- 📄 Paper Presentation – IEEE AIC 2025
+- 🏅 Innovation Award – Thapar 2024
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Khushi0806&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi0806&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Khushi0806&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
+  </a>
+  <a href="mailto:khushi31806@gmail.com">
+    <img src="https://img.icons8.com/color/48/gmail-new.png" width="40"/>
+  </a>
+  <a href="https://github.com/Khushi0806">
+    <img src="https://skillicons.dev/icons?i=github" width="40"/>
+  </a>
+</p>
+
+<div align="center">
+
+### "Building ideas into impactful solutions."
+
+⭐ Thanks for visiting my profile!
+
+</div>
