@@ -46,8 +46,9 @@
 </p>
 
 ### Tools & Technologies
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,mysql,gcp,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,mysql,gcp,aws,azure,vscode" />
 </p>
 
 ---
