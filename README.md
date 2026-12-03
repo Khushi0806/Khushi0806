@@ -55,12 +55,9 @@
 ## 🚀 Featured Projects
 
 | Project | Description |
-## 🚀 Featured Projects
-
-| Project | Description |
 |---|---|
 | 🎯 TalentForge | AI-powered Interview-as-a-Service platform featuring intelligent question generation, automated interview scheduling, candidate evaluation and feedback reports. |
-| 🚗 DriveSense | Real-time driver monitoring and fleet management solution for truck fleet owners, providing insights into driver behaviour and vehicle activity through a dashboard. Also designed for school bus transportation, enabling parents to monitor bus journeys and gain visibility into driver behaviour for enhanced student safety. |
+| 🚗 DriveSense |Real-time fleet monitoring solution for truck owners to track driver behaviour and vehicle activity, with a parent dashboard for monitoring school bus journeys and driver behaviour. |
 | 🧠 Brain Tumor Segmentation | Hybrid CNN + U-Net based medical image segmentation for brain tumor detection. |
 | 🚦 IntelliRoute | AI-powered intelligent traffic management system. |
 | 💰 FinTube | FinTech project developed during HackTech. |
