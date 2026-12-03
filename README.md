@@ -24,9 +24,6 @@
 - 💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
 - 🌱 Currently strengthening my DSA skills in C++ and exploring advanced AI/ML concepts.
 - 🔬 Interested in building intelligent solutions for real-world problems.
-- 🏆 Winner of Tekathon 2025.
-- 🚀 National Semifinalist at Flipkart GRiD 7.0.
-- 📄 Research paper presented at IEEE AIC 2025.
 - 📫 Reach me at: **khushi31806@gmail.com**
 
 ---
@@ -58,12 +55,17 @@
 ## 🚀 Featured Projects
 
 | Project | Description |
+## 🚀 Featured Projects
+
+| Project | Description |
 |---|---|
-| 🧠 Brain Tumor Segmentation | Hybrid CNN + U-Net for medical image segmentation |
-| 🚦 IntelliRoute | AI-powered intelligent traffic management |
-| 💰 FinTube | FinTech project developed during HackTech |
-| 📚 Book Recommendation System | Personalized recommendations using KNN |
-| ✍️ Post Composer | Multi-platform post composer built with React |
+| 🎯 TalentForge | AI-powered Interview-as-a-Service platform featuring intelligent question generation, automated interview scheduling, candidate evaluation and feedback reports. |
+| 🚗 DriveSense | Real-time driver monitoring and fleet management solution for truck fleet owners, providing insights into driver behaviour and vehicle activity through a dashboard. Also designed for school bus transportation, enabling parents to monitor bus journeys and gain visibility into driver behaviour for enhanced student safety. |
+| 🧠 Brain Tumor Segmentation | Hybrid CNN + U-Net based medical image segmentation for brain tumor detection. |
+| 🚦 IntelliRoute | AI-powered intelligent traffic management system. |
+| 💰 FinTube | FinTech project developed during HackTech. |
+| 📚 Book Recommendation System | Personalized book recommendation system using KNN. |
+| ✍️ Post Composer | Multi-platform post composer built with React, featuring platform-specific validation and draft management. |
 
 ---
 
